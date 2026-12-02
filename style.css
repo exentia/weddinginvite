@@ -485,8 +485,13 @@ a { color: inherit; }
   font-size: clamp(1.3rem, 5vw, 1.7rem);
   color: var(--gold-light);
   margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  line-height: 1.2;
 }
-.book-cover-names .amp { color: var(--gold); font-style: italic; margin: 0 0.2em; }
+.book-cover-names .amp { color: var(--gold); font-style: italic; font-size: 0.75em; }
 
 .book-hint {
   position: relative;
