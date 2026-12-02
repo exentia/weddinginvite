@@ -6,9 +6,9 @@
 
 const weddingConfig = {
   brideName: "Afreen Shaikh",
-  groomName: "Aftab Turk",
+  groomName: "Aftab Turuk",
   brideParents: "Mr. & Mrs. Shaikh",
-  groomParents: "Mr. & Mrs. Turk",
+  groomParents: "Mr. & Mrs. Turuk",
 
   // The Nikah is the main ceremony: it drives the countdown, the Save-the-Date
   // scroll, the closing date, and its own dedicated spotlight section — it is
@@ -26,34 +26,7 @@ const weddingConfig = {
   },
 
   // Swipeable pre-wedding festivities carousel.
-  events: [
-    {
-      id: "mehndi",
-      title: "Mehndi",
-      date: "2026-12-16",
-      startTime: "19:00",
-      endTime: "23:00",
-      venue: "Family Residence",
-      address: "Haa Meem Residency",
-      mapsUrl: "https://maps.google.com/?q=Haa+Meem",
-      description: "An evening of henna, music, and joyful beginnings with family and friends.",
-      theme: "mehndi",
-      dressCode: { label: "Mehndi Greens & Festive Hues", color: "#496934" }
-    },
-    {
-      id: "haldi",
-      title: "Haldi",
-      date: "2026-12-17",
-      startTime: "19:00",
-      endTime: "23:00",
-      venue: "Family Residence",
-      address: "Haa Meem Residency",
-      mapsUrl: "https://maps.google.com/?q=Haa+Meem",
-      description: "A joyful turmeric ceremony blessing the couple with warmth and good fortune ahead of their big day.",
-      theme: "haldi",
-      dressCode: { label: "Sunshine Yellow & Marigold", color: "#D9A441" }
-    }
-  ],
+  events: [],
 
   backgroundMusic: "audio.mp3" // e.g. "assets/nasheed.mp3" — music control stays hidden while empty
 };
@@ -700,7 +673,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initDatesAndNames();
   initSaveDate();
   initCountdown();
-  initFestivities();
+  // initFestivities();
   initReception();
   initLocation();
   initScrollReveal();
