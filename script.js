@@ -17,12 +17,12 @@ const weddingConfig = {
     id: "nikah",
     title: "Nikah",
     date: "2026-12-18",
-    startTime: "19:00",
-    endTime: "21:00",
+    startTime: "17:00",
+    endTime: "19:00",
     venue: "Seasons 24",
-    address: "Banquet hall TVCC city centre 9th floor above Croma show room Dhanori Pune-411015, Maharashtra",
-    mapsUrl: "https://maps.app.goo.gl/E2gMSjTNXPto4pGb6",
-    description: "With the blessings of Allah SWT and our beloved families, we invite you to witness our Nikah."
+    address: "9th Floor, Triaa, Vasantam City Center, Dhanori Rd, Siddartha Nagar, Dhanori, Pune, Maharashtra 411015",
+    mapsUrl: "https://maps.app.goo.gl/ReLwcdMDA5C7aAsu7",
+    description: "With the blessings of Allah SWT and our beloved families, we invite you to witness our Nikah, after Namaz-e-Asar."
   },
 
   // Swipeable pre-wedding festivities carousel.
@@ -511,7 +511,7 @@ function initFestivities() {
 function initReception() {
   document.getElementById("receptionTitle").textContent = nikahEvent.title;
   document.getElementById("receptionDate").textContent =
-    `${formatLongDate(nikahEvent.date)} · ${formatTime12h(nikahEvent.startTime)}`;
+    `${formatLongDate(nikahEvent.date)} · ${formatTime12h(nikahEvent.startTime)} (after Namaz-e-Asar)`;
   document.getElementById("receptionVenue").textContent = `${nikahEvent.venue}, ${nikahEvent.address}`;
   document.getElementById("receptionAddToCalendar").addEventListener("click", () => openGoogleCalendar(nikahEvent));
 
