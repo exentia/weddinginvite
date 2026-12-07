@@ -511,7 +511,7 @@ function initFestivities() {
 function initReception() {
   document.getElementById("receptionTitle").textContent = nikahEvent.title;
   document.getElementById("receptionDate").textContent =
-    `${formatLongDate(nikahEvent.date)} · ${formatTime12h(nikahEvent.startTime)} (after Namaz-e-Asar)`;
+    `${formatLongDate(nikahEvent.date)} · ${formatTime12h(nikahEvent.startTime)} (after Namaz-e-Asar, followed by dinner)`;
   document.getElementById("receptionVenue").textContent = `${nikahEvent.venue}, ${nikahEvent.address}`;
   document.getElementById("receptionAddToCalendar").addEventListener("click", () => openGoogleCalendar(nikahEvent));
 
