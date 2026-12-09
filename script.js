@@ -257,8 +257,8 @@ function initTypedNames() {
   splitLetters(groomEl, weddingConfig.groomName);
   splitLetters(brideEl, weddingConfig.brideName);
 
-  document.getElementById("groomParentsLine").textContent = `Son of ${weddingConfig.groomParents}`;
-  document.getElementById("brideParentsLine").textContent = `Daughter of ${weddingConfig.brideParents}`;
+  document.getElementById("groomParentsLine").textContent = `${weddingConfig.groomParents}`;
+  document.getElementById("brideParentsLine").textContent = `${weddingConfig.brideParents}`;
 
   const firstPage = document.getElementById("first-page");
   const observer = new IntersectionObserver(
