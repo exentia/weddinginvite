@@ -7,8 +7,8 @@
 const weddingConfig = {
   brideName: "Afreen Shaikh",
   groomName: "Aftab Turuk",
-  brideParents: "Mr. & Mrs. Shaikh",
-  groomParents: "Mr. & Mrs. Turuk",
+  brideParents: "D/o Mr. Hasrat and Shamim Shaikh",
+  groomParents: "S/o Late Mr. Abdul Shakoor and Mrs. Qamar Turuk",
 
   // The Nikah is the main ceremony: it drives the countdown, the Save-the-Date
   // scroll, the closing date, and its own dedicated spotlight section — it is
